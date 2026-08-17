@@ -17,40 +17,44 @@ Ce dépôt présente les **résultats d'expérimentations** d'un générateur au
 
 ## Scénarios expérimentaux
 
-| Scénario | Classes 1AC | Classes 2AC | Classes 3AC | Total classes | Salles disponibles |
-|----------|-------------|-------------|-------------|---------------|-------------------|
-| S1       | 3           | 3           | 3           | 9             | 8                 |
-| S2       | 4           | 4           | 4           | 12            | 12                |
-| S3       | 5           | 5           | 5           | 15            | 17                |
-| S4       | 6           | 6           | 6           | 18            | 23                |
-| S5       | 8           | 8           | 8           | 24            | 31                |
-| S6       | 9           | 9           | 9           | 27            | 33                |
-| S7       | 10          | 10          | 10          | 30            | 36                |
+| Scénario | Classes 1AC | Classes 2AC | Classes 3AC | Salles disponibles| Total classes  |
+|----------|-------------|-------------|-------------|-------------------|-------------------|
+| S1       | 1           | 1           | 1           | 5                 | 3                 |
+| S2       | 2           | 1           | 1           | 5                 | 4                 |
+| S3       | 2           | 1           | 2           | 5                 | 5                 |
+| S4       | 3           | 1           | 2           | 6                 | 6                 |
+| S5       | 2           | 2           | 2           | 6                 | 6                 |
+| S6       | 3           | 3           | 2           | 7                 | 8                 |
+| S7       | 3           | 3           | 3           | 9                 | 9                 |
 
 ---
 
 ## Structure du dossier `experiences/`
 
-Chaque scénario possède son propre sous‑dossier (`S1/`, `S2/`, …) contenant :
+Chaque scénario possède son propre sous-dossier (`S1/`, `S2/`, …) contenant les résultats de l'expérience :
+
+```text
 experiences/
 ├── S1/
-│ ├── classes/ # Emplois du temps par classe (CSV)
-│ ├── teachers/ # Emplois du temps par enseignant (CSV)
-│ ├── rooms/ # Occupation des salles (CSV)
-│ ├── attributions.csv # Tableau enseignant → classe / matière / salle fixe
-│ ├── summary.json # Métriques de résolution (temps, conflits, salles utilisées…)
-│ ├── model_phase1.pb # Modèle CP‑SAT de la phase 1 (protobuf)
-│ ├── model_phase2.pb # Modèle CP‑SAT de la phase 2
-│ ├── model_phase3.pb # Modèle CP‑SAT de la phase 3
-│ └── logs.txt # Journal de l'exécution
+│   ├── classes/              # Emplois du temps par classe (CSV)
+│   ├── teachers/             # Emplois du temps par enseignant (CSV)
+│   ├── rooms/                # Occupation des salles (CSV)
+│   ├── attributions.csv      # Enseignant → classe / matière / salle fixe
+│   ├── summary.json          # Métriques de résolution
+│   ├── model_phase1.pb      # Modèle CP-SAT de la phase 1
+│   ├── model_phase2.pb      # Modèle CP-SAT de la phase 2
+│   ├── model_phase3.pb      # Modèle CP-SAT de la phase 3
+│   └── logs.txt              # Journal de l'exécution
+│
 ├── S2/
-│ └── ...
+│   └── ...
+│
 └── ...
 
-text
 
-En cas d’échec d’un scénario, un fichier `error.log` est créé à la place des résultats.
+En cas d’échec d’un scénario, un fichier error.log est créé à la place des résultats. 
 
+...
 ---
 
 ## Utilisation de `batch_run.py`
