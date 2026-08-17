@@ -1,0 +1,9 @@
+# Ignorer tous les fichiers et dossiers par défaut
+*
+
+# Autoriser uniquement les éléments suivants
+!.gitignore
+!README.md
+!batch_run.py
+!experiences/
+!experiences/**

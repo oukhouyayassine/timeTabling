@@ -1,0 +1,46 @@
+teacher,subject,class,fixed_room,weekly_hours
+T1,Social Studies,1AC-1,R1,3
+T1,Social Studies,1AC-2,R1,3
+T1,Social Studies,2AC-1,R1,3
+T1,Social Studies,3AC-1,R1,3
+T2,Family Education,1AC-1,R1,2
+T2,Family Education,1AC-2,R1,2
+T2,Family Education,2AC-1,R1,2
+T3,Islamic Education,1AC-1,R5,2
+T3,Islamic Education,1AC-2,R5,2
+T3,Islamic Education,2AC-1,R5,2
+T3,Islamic Education,3AC-1,R5,2
+T4,Physical Education,1AC-1,R5,2
+T4,Physical Education,1AC-2,R5,2
+T4,Physical Education,2AC-1,R5,2
+T4,Physical Education,3AC-1,R5,2
+T5,Technology,2AC-1,R3,2
+T5,Technology,3AC-1,R3,2
+T6,Mathematics,1AC-1,R3,5
+T6,Mathematics,1AC-2,R3,5
+T6,Mathematics,2AC-1,R3,4
+T6,Mathematics,3AC-1,R3,5
+T7,Physics and Chemistry,1AC-1,R5,2
+T7,Physics and Chemistry,1AC-2,R5,2
+T7,Physics and Chemistry,2AC-1,R5,2
+T7,Physics and Chemistry,3AC-1,R5,2
+T8,English Language,1AC-1,R5,2
+T8,English Language,1AC-2,R5,2
+T8,English Language,2AC-1,R5,2
+T8,English Language,3AC-1,R5,2
+T9,Arabic Language,1AC-1,R3,4
+T9,Arabic Language,1AC-2,R3,4
+T9,Arabic Language,2AC-1,R3,4
+T9,Arabic Language,3AC-1,R3,4
+T10,French Language,1AC-1,R1,4
+T10,French Language,1AC-2,R1,4
+T10,French Language,2AC-1,R1,4
+T10,French Language,3AC-1,R1,4
+T11,Computer Science,1AC-1,R3,1
+T11,Computer Science,1AC-2,R3,1
+T11,Computer Science,2AC-1,R3,1
+T11,Computer Science,3AC-1,R3,1
+T12,Life and Earth Sciences,1AC-1,R5,2
+T12,Life and Earth Sciences,1AC-2,R5,2
+T12,Life and Earth Sciences,2AC-1,R5,2
+T12,Life and Earth Sciences,3AC-1,R5,2

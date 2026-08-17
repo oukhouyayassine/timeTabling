@@ -1,0 +1,7 @@
+[2026-08-17T16:20:08.978739] Scénario S7
+Classes: 3x1AC, 3x2AC, 3x3AC
+Salles disponibles: 9
+Phase 1: OPTIMAL en 0.01s
+Phase 2: FEASIBLE en 250.67s
+Phase 3: OPTIMAL en 1.41s
+Salle supplémentaire utilisée: Non

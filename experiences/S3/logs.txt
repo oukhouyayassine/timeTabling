@@ -1,0 +1,7 @@
+[2026-08-17T16:05:52.452986] Scénario S3
+Classes: 2x1AC, 1x2AC, 2x3AC
+Salles disponibles: 5
+Phase 1: OPTIMAL en 0.00s
+Phase 2: OPTIMAL en 9.31s
+Phase 3: OPTIMAL en 0.74s
+Salle supplémentaire utilisée: Non
