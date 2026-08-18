@@ -19,13 +19,16 @@ from timetable_solver import (
 
 # Définition des scénarios : (identifiant, 1AC, 2AC, 3AC, salles disponibles)
 SCENARIOS = [
+    
     ("S1", 1, 1, 1, 5),
     ("S2", 2, 1, 1, 5),
     ("S3", 2, 1, 2, 5),
     ("S4", 3, 2, 1, 6),
     ("S5", 2, 2, 2, 6),
     ("S6", 3, 3, 2, 7),
-    ("S7", 3, 3, 3, 9),
+    ("S7", 3, 3, 3, 7),
+    ("S8", 4, 4, 4, 12),
+    
 ]
 
 # Dossier racine pour les expériences
