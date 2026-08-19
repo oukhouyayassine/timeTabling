@@ -1,0 +1,9 @@
+[2026-08-19T17:58:35.745911] Scénario S14
+Classes: 10x1AC, 10x2AC, 10x3AC
+Salles disponibles: 55
+Salles utilisées (phase 2): 34
+Phase 1: OPTIMAL en 0.19s
+Phase 2: FEASIBLE en 2233.25s
+Phase 3: OPTIMAL en 6.34s
+Salles supplémentaires utilisées: 0
+Total salles utilisées: 55

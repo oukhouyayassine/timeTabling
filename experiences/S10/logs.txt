@@ -1,0 +1,9 @@
+[2026-08-19T12:35:18.455836] Scénario S10
+Classes: 6x1AC, 6x2AC, 6x3AC
+Salles disponibles: 26
+Salles utilisées (phase 2): 13
+Phase 1: OPTIMAL en 0.04s
+Phase 2: FEASIBLE en 465.01s
+Phase 3: OPTIMAL en 23.62s
+Salles supplémentaires utilisées: 3
+Total salles utilisées: 29

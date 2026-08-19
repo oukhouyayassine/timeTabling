@@ -1,0 +1,9 @@
+[2026-08-19T10:24:04.905717] Scénario S8
+Classes: 4x1AC, 4x2AC, 4x3AC
+Salles disponibles: 12
+Salles utilisées (phase 2): 11
+Phase 1: OPTIMAL en 0.01s
+Phase 2: FEASIBLE en 451.44s
+Phase 3: OPTIMAL en 1.57s
+Salles supplémentaires utilisées: 0
+Total salles utilisées: 12

@@ -1,7 +1,9 @@
-[2026-08-17T16:14:26.421584] Scénario S5
+[2026-08-19T10:06:45.126813] Scénario S5
 Classes: 2x1AC, 2x2AC, 2x3AC
 Salles disponibles: 6
-Phase 1: OPTIMAL en 0.00s
-Phase 2: FEASIBLE en 250.48s
-Phase 3: OPTIMAL en 1.02s
-Salle supplémentaire utilisée: Non
+Salles utilisées (phase 2): 5
+Phase 1: OPTIMAL en 0.01s
+Phase 2: FEASIBLE en 451.11s
+Phase 3: OPTIMAL en 1.89s
+Salles supplémentaires utilisées: 0
+Total salles utilisées: 6

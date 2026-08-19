@@ -1,0 +1,9 @@
+[2026-08-19T14:19:18.338658] Scénario S11
+Classes: 7x1AC, 7x2AC, 7x3AC
+Salles disponibles: 30
+Salles utilisées (phase 2): 16
+Phase 1: OPTIMAL en 0.04s
+Phase 2: FEASIBLE en 2500.36s
+Phase 3: OPTIMAL en 72.48s
+Salles supplémentaires utilisées: 3
+Total salles utilisées: 33

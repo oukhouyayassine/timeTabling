@@ -1,0 +1,9 @@
+[2026-08-19T18:20:42.759578] Scénario S13
+Classes: 9x1AC, 9x2AC, 9x3AC
+Salles disponibles: 60
+Salles utilisées (phase 2): 31
+Phase 1: OPTIMAL en 0.11s
+Phase 2: FEASIBLE en 503.56s
+Phase 3: OPTIMAL en 14.30s
+Salles supplémentaires utilisées: 1
+Total salles utilisées: 61

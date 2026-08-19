@@ -1,7 +1,9 @@
-[2026-08-17T16:15:48.741177] Scénario S6
+[2026-08-19T10:07:24.605808] Scénario S6
 Classes: 3x1AC, 3x2AC, 2x3AC
 Salles disponibles: 7
+Salles utilisées (phase 2): 6
 Phase 1: OPTIMAL en 0.01s
-Phase 2: OPTIMAL en 16.73s
-Phase 3: OPTIMAL en 59.77s
-Salle supplémentaire utilisée: Non
+Phase 2: OPTIMAL en 25.15s
+Phase 3: OPTIMAL en 6.00s
+Salles supplémentaires utilisées: 0
+Total salles utilisées: 7

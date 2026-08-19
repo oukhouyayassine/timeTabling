@@ -1,0 +1,9 @@
+[2026-08-19T14:28:35.379756] Scénario S12
+Classes: 8x1AC, 8x2AC, 8x3AC
+Salles disponibles: 35
+Salles utilisées (phase 2): 26
+Phase 1: OPTIMAL en 0.11s
+Phase 2: FEASIBLE en 463.23s
+Phase 3: OPTIMAL en 6.37s
+Salles supplémentaires utilisées: 0
+Total salles utilisées: 35

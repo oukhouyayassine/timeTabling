@@ -1,65 +1,73 @@
-# Générateur d'Emploi du Temps pour Collèges Marocains
+# Moroccan Middle School Timetable Generator
 
-Ce dépôt présente les **résultats d'expérimentations** d'un générateur automatique d'emplois du temps basé sur la programmation par contraintes (OR‑Tools CP‑SAT).
+This repository presents the **experimental results** of an automatic timetable generator based on constraint programming using **OR-Tools CP-SAT**.
 
-> ⚠️ **Note** : le code du solveur (`timetable_solver.py`) et l'application Streamlit (`app.py`) ne sont **pas inclus** dans ce dépôt public. Seuls le script d'exécution en lot et les résultats produits sont partagés.
-
----
-
-## Contenu du dépôt
-
-| Élément | Description |
-|---------|-------------|
-| `batch_run.py` | Script Python qui exécute les scénarios S1 à S7 et sauvegarde les résultats dans `experiences/`. |
-| `experiences/` | Dossier contenant, pour chaque scénario, les emplois du temps des classes, des enseignants et des salles au format CSV, ainsi que les métriques et les modèles CP‑SAT. |
+> ⚠️ **Note:** The solver code (`timetable_solver.py`) and the Streamlit application (`app.py`) are **not included** in this public repository. Only the batch execution script and the generated experimental results are shared.
 
 ---
 
-## Scénarios expérimentaux
+## Repository Contents
 
-| Scénario | Classes 1AC | Classes 2AC | Classes 3AC | Salles disponibles| Total classes  |
-|----------|-------------|-------------|-------------|-------------------|-------------------|
-| S1       | 1           | 1           | 1           | 5                 | 3                 |
-| S2       | 2           | 1           | 1           | 5                 | 4                 |
-| S3       | 2           | 1           | 2           | 5                 | 5                 |
-| S4       | 3           | 1           | 2           | 6                 | 6                 |
-| S5       | 2           | 2           | 2           | 6                 | 6                 |
-| S6       | 3           | 3           | 2           | 7                 | 8                 |
-| S7       | 3           | 3           | 3           | 9                 | 9                 |
+| Item           | Description                                                                                                                                   |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `batch_run.py` | Python script that runs scenarios S1 to S7 and saves the results in `experiences/`.                                                           |
+| `experiences/` | Directory containing, for each scenario, class, teacher, and room timetables in CSV format, along with performance metrics and CP-SAT models. |
 
 ---
 
-## Structure du dossier `experiences/`
+## Experimental Scenarios
 
-Chaque scénario possède son propre sous-dossier (`S1/`, `S2/`, …) contenant les résultats de l'expérience :
+| Scenario | 1AC Classes | 2AC Classes | 3AC Classes | Available Rooms | Total Classes |
+|----------|-------------|-------------|-------------|-----------------|---------------|
+| S1       | 1           | 1           | 1           | 5               | 3             |
+| S2       | 2           | 1           | 1           | 5               | 4             |
+| S3       | 2           | 1           | 2           | 5               | 5             |
+| S4       | 3           | 2           | 1           | 6               | 6             |
+| S5       | 2           | 2           | 2           | 6               | 6             |
+| S6       | 3           | 3           | 2           | 7               | 8             |
+| S7       | 3           | 3           | 3           | 7               | 9             |
+| S8       | 4           | 4           | 4           | 12              | 12            |
+| S9       | 5           | 5           | 5           | 19              | 15            |
+| S10      | 6           | 6           | 6           | 26              | 18            |
+| S11      | 7           | 7           | 7           | 30              | 21            |
+| S12      | 8           | 8           | 8           | 35              | 24            |
+| S13      | 9           | 9           | 9           | 60              | 27            |
+| S14      | 10          | 10          | 10          | 55              | 30            |
+---
+
+## `experiences/` Directory Structure
+
+Each scenario has its own subdirectory (`S1/`, `S2/`, …) containing the corresponding experimental results:
 
 ```text
 experiences/
 ├── S1/
-│   ├── classes/              # Emplois du temps par classe (CSV)
-│   ├── teachers/             # Emplois du temps par enseignant (CSV)
-│   ├── rooms/                # Occupation des salles (CSV)
-│   ├── attributions.csv      # Enseignant → classe / matière / salle fixe
-│   ├── summary.json          # Métriques de résolution
-│   ├── model_phase1.pb      # Modèle CP-SAT de la phase 1
-│   ├── model_phase2.pb      # Modèle CP-SAT de la phase 2
-│   ├── model_phase3.pb      # Modèle CP-SAT de la phase 3
-│   └── logs.txt              # Journal de l'exécution
+│   ├── classes/              # Class timetables (CSV)
+│   ├── teachers/             # Teacher timetables (CSV)
+│   ├── rooms/                # Room occupancy schedules (CSV)
+│   ├── attributions.csv      # Teacher → class / subject / fixed room assignments
+│   ├── summary.json          # Solver performance metrics
+│   └── logs.txt              # Execution log   
+│   
+│
+│   
 │
 ├── S2/
 │   └── ...
 │
 └── ...
+```
 
+If a scenario fails, an `error.log` file is created in the corresponding scenario directory instead of the expected result files.
 
-En cas d’échec d’un scénario, un fichier error.log est créé à la place des résultats. 
-
-...
 ---
 
-## Utilisation de `batch_run.py`
+## Running `batch_run.py`
 
-Le script `batch_run.py` permet de relancer l'ensemble des expérimentations :
+The `batch_run.py` script allows you to run all experimental scenarios:
 
 ```bash
 python batch_run.py
+```
+
+The script automatically executes scenarios **S1 through S7** and stores the generated results in the `experiences/` directory.

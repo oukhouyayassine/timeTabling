@@ -1,7 +1,9 @@
-[2026-08-17T16:10:10.129863] Scénario S4
+[2026-08-19T09:59:04.422264] Scénario S4
 Classes: 3x1AC, 2x2AC, 1x3AC
 Salles disponibles: 6
+Salles utilisées (phase 2): 5
 Phase 1: OPTIMAL en 0.00s
-Phase 2: FEASIBLE en 250.78s
-Phase 3: OPTIMAL en 2.33s
-Salle supplémentaire utilisée: Non
+Phase 2: FEASIBLE en 456.73s
+Phase 3: OPTIMAL en 7.65s
+Salles supplémentaires utilisées: 0
+Total salles utilisées: 6

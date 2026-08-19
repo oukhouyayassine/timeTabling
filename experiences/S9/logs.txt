@@ -1,0 +1,7 @@
+[2026-08-19T11:17:03.096148] Scénario S9
+Classes: 5x1AC, 5x2AC, 5x3AC
+Salles disponibles: 19
+Phase 1: OPTIMAL en 0.08s
+Phase 2: FEASIBLE en 253.14s
+Phase 3: OPTIMAL en 81.23s
+Salle supplémentaire utilisée: Non
